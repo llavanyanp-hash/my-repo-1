@@ -1,0 +1,203 @@
+body {
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+    font-family: Arial, sans-serif;
+}
+
+.success-container {
+    background: white;
+    width: 450px;
+    margin: 100px auto;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.success-icon {
+    background: #16a34a;
+    color: white;
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    border-radius: 50%;
+    font-size: 40px;
+    margin: auto;
+}
+
+.success-container h1 {
+    color: #2563eb;
+}
+
+.success-container p {
+    color: #555;
+    font-size: 17px;
+}
+
+.home-btn {
+    display: inline-block;
+    background: #5b21b6;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.home-btn:hover {
+    background: #2563eb;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6fc;
+    color: #333;
+}
+
+header {
+    background: #153d68;
+    color: white;
+    text-align: center;
+    padding: 28px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #286090;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffdf70;
+}
+
+.hero {
+    background: linear-gradient(120deg, #dceeff, #a9d2f4);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: #153d68;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-block;
+    background: #286090;
+    color: white;
+    padding: 13px 22px;
+    margin: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #153d68;
+}
+
+.content {
+    background: white;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.content h2 {
+    color: #153d68;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #edf5ff;
+    width: 220px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    background: #286090;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #153d68;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+@media(max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .content {
+        margin: 15px;
+        padding: 20px;
+    }
+    .college-photo {
+    width: 100%;
+    max-width: 700px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+}
